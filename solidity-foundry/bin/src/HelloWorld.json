@@ -1,0 +1,445 @@
+{
+    "contractName": "HelloWorld",
+    "abi": [
+        {
+            "inputs": [
+                {
+                    "internalType": "string",
+                    "name": "_initialGreeting",
+                    "type": "string"
+                }
+            ],
+            "stateMutability": "nonpayable",
+            "type": "constructor"
+        },
+        {
+            "inputs": [],
+            "name": "getGreeting",
+            "outputs": [
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [],
+            "name": "greeting",
+            "outputs": [
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "string",
+                    "name": "_newGreeting",
+                    "type": "string"
+                }
+            ],
+            "name": "setGreeting",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        }
+    ],
+    "metadata": "{\"compiler\":{\"version\":\"0.8.30+commit.73712a01\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[{\"internalType\":\"string\",\"name\":\"_initialGreeting\",\"type\":\"string\"}],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"inputs\":[],\"name\":\"getGreeting\",\"outputs\":[{\"internalType\":\"string\",\"name\":\"\",\"type\":\"string\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"greeting\",\"outputs\":[{\"internalType\":\"string\",\"name\":\"\",\"type\":\"string\"}],\"stateMutability\":\"view\",\"type\":\"function\"},{\"inputs\":[{\"internalType\":\"string\",\"name\":\"_newGreeting\",\"type\":\"string\"}],\"name\":\"setGreeting\",\"outputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"function\"}],\"devdoc\":{\"kind\":\"dev\",\"methods\":{},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"/Web3/solidity-foundry/src/HelloWorld.sol\":\"HelloWorld\"},\"evmVersion\":\"prague\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\"},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[],\"viaIR\":true},\"sources\":{\"/Web3/solidity-foundry/src/HelloWorld.sol\":{\"keccak256\":\"0xdce017d45a1f544ffca4a73975612c89a9ef74be5183ba06d561716fefd4eb76\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://82e84111210b4a2a01c32b32de17bab040cb85ecbbf249b2b5c492e24303c684\",\"dweb:/ipfs/QmUR5YDFxPNJBZCiEBYNWj4H9FpGfJLeyBDkd3WLAMyDwJ\"]}},\"version\":1}",
+    "bytecode": "6080604052346101f4576105bc80380380610019816101f8565b9283398101906020818303126101f4578051906001600160401b0382116101f4570181601f820112156101f4578051906001600160401b0382116101e05761006a601f8301601f19166020016101f8565b92828452602083830101116101f457815f9260208093018386015e8301015280516001600160401b0381116101e0575f54600181811c911680156101d6575b60208210146101c257601f8111610160575b50602091601f8211600114610102579181925f926100f7575b50508160011b915f199060031b1c1916175f555b60405161039e908161021e8239f35b015190505f806100d4565b601f198216925f8052805f20915f5b85811061014857508360019510610130575b505050811b015f556100e8565b01515f1960f88460031b161c191690555f8080610123565b91926020600181928685015181550194019201610111565b5f80527f290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563601f830160051c810191602084106101b8575b601f0160051c01905b8181106101ad57506100bb565b5f81556001016101a0565b9091508190610197565b634e487b7160e01b5f52602260045260245ffd5b90607f16906100a9565b634e487b7160e01b5f52604160045260245ffd5b5f80fd5b6040519190601f01601f191682016001600160401b038111838210176101e05760405256fe6080806040526004361015610012575f80fd5b5f3560e01c908163a41368621461006c57508063ef690cc01461003d5763fe50cc721461003d575f80fd5b34610068575f3660031901126100685761006461005861027d565b6040519182918261031e565b0390f35b5f80fd5b346100685760203660031901126100685760043567ffffffffffffffff811161006857366023820112156100685780600401359067ffffffffffffffff821161020f576100c3601f8301601f191660200184610223565b818352366024838301011161006857815f926024602093018386013783010152805167ffffffffffffffff811161020f576100fe5f54610245565b601f81116101a8575b50602091601f8211600114610142579181925f92610137575b50505f19600383901b1c191660019190911b175f55005b015190508280610120565b601f198216925f80525f5160206103495f395f51905f52915f5b85811061019057508360019510610178575b505050811b015f55005b01515f1960f88460031b161c1916905582808061016e565b9192602060018192868501518155019401920161015c565b5f8052601f820160051c5f5160206103495f395f51905f520190602083106101fa575b601f0160051c5f5160206103495f395f51905f5201905b8181106101ef5750610107565b5f81556001016101e2565b5f5160206103495f395f51905f5291506101cb565b634e487b7160e01b5f52604160045260245ffd5b90601f8019910116810190811067ffffffffffffffff82111761020f57604052565b90600182811c92168015610273575b602083101461025f57565b634e487b7160e01b5f52602260045260245ffd5b91607f1691610254565b604051905f825f549161028f83610245565b80835292600181169081156102ff57506001146102b5575b6102b392500383610223565b565b505f80805290915f5160206103495f395f51905f525b8183106102e35750509060206102b3928201016102a7565b60209193508060019154838589010152019101909184926102cb565b602092506102b394915060ff191682840152151560051b8201016102a7565b602060409281835280519182918282860152018484015e5f828201840152601f01601f191601019056fe290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563a26469706673582212200f7b4e7914255cc5382a222ecb29e2f0e1a08f364d86e62edfe4b9edd87c949064736f6c634300081e0033",
+    "deployedBytecode": "6080806040526004361015610012575f80fd5b5f3560e01c908163a41368621461006c57508063ef690cc01461003d5763fe50cc721461003d575f80fd5b34610068575f3660031901126100685761006461005861027d565b6040519182918261031e565b0390f35b5f80fd5b346100685760203660031901126100685760043567ffffffffffffffff811161006857366023820112156100685780600401359067ffffffffffffffff821161020f576100c3601f8301601f191660200184610223565b818352366024838301011161006857815f926024602093018386013783010152805167ffffffffffffffff811161020f576100fe5f54610245565b601f81116101a8575b50602091601f8211600114610142579181925f92610137575b50505f19600383901b1c191660019190911b175f55005b015190508280610120565b601f198216925f80525f5160206103495f395f51905f52915f5b85811061019057508360019510610178575b505050811b015f55005b01515f1960f88460031b161c1916905582808061016e565b9192602060018192868501518155019401920161015c565b5f8052601f820160051c5f5160206103495f395f51905f520190602083106101fa575b601f0160051c5f5160206103495f395f51905f5201905b8181106101ef5750610107565b5f81556001016101e2565b5f5160206103495f395f51905f5291506101cb565b634e487b7160e01b5f52604160045260245ffd5b90601f8019910116810190811067ffffffffffffffff82111761020f57604052565b90600182811c92168015610273575b602083101461025f57565b634e487b7160e01b5f52602260045260245ffd5b91607f1691610254565b604051905f825f549161028f83610245565b80835292600181169081156102ff57506001146102b5575b6102b392500383610223565b565b505f80805290915f5160206103495f395f51905f525b8183106102e35750509060206102b3928201016102a7565b60209193508060019154838589010152019101909184926102cb565b602092506102b394915060ff191682840152151560051b8201016102a7565b602060409281835280519182918282860152018484015e5f828201840152601f01601f191601019056fe290decd9548b62a8d60345a988386fc84ba6bc95484008f6362f93160ef3e563a26469706673582212200f7b4e7914255cc5382a222ecb29e2f0e1a08f364d86e62edfe4b9edd87c949064736f6c634300081e0033",
+    "sourceMap": "245:677:20:-:0;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;-1:-1:-1;;;;;245:677:20;;;;;;;;;;;;;;;;-1:-1:-1;;;;;245:677:20;;;;;;;;-1:-1:-1;;245:677:20;;;;:::i;:::-;;;;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;;;;;;;-1:-1:-1;;;;;245:677:20;;;;-1:-1:-1;245:677:20;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;;-1:-1:-1;245:677:20;;;-1:-1:-1;245:677:20;;-1:-1:-1;245:677:20;;;;;;;;;;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;-1:-1:-1;245:677:20;;;;;-1:-1:-1;245:677:20;;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;-1:-1:-1;245:677:20;;-1:-1:-1;245:677:20;;;;;;;;;-1:-1:-1;;245:677:20;;;-1:-1:-1;;;;;245:677:20;;;;;;;;;;:::o",
+    "deployedSourceMap": "245:677:20:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;245:677:20;;;;;;;:::i;:::-;;;;;;;;:::i;:::-;;;;;;;;;;;;;;-1:-1:-1;;245:677:20;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;245:677:20;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;;;245:677:20;;;;;;;;;;;;;;;;;;;;-1:-1:-1;245:677:20;;;;;;;;;;;;;-1:-1:-1;;;;;;;;;;;245:677:20;;;;;;;;;;;;;;;;-1:-1:-1;;;245:677:20;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;;;;;;;;;;245:677:20;;;;;;;;;;;;-1:-1:-1;;;;;;;;;;;245:677:20;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;;;;;;;;;;245:677:20;-1:-1:-1;245:677:20;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;;;:::i;:::-;:::o;:::-;-1:-1:-1;245:677:20;;;;;;-1:-1:-1;;;;;;;;;;;245:677:20;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;245:677:20;;;;:::o",
+    "sourcePath": "/Web3/solidity-foundry/src/HelloWorld.sol",
+    "compiler": {
+        "name": "solc",
+        "version": "0.8.30+commit.73712a01"
+    },
+    "ast": {
+        "absolutePath": "/Web3/solidity-foundry/src/HelloWorld.sol",
+        "exportedSymbols": {
+            "HelloWorld": [
+                39712
+            ]
+        },
+        "id": 39713,
+        "license": "MIT",
+        "nodeType": "SourceUnit",
+        "nodes": [
+            {
+                "id": 39681,
+                "literals": [
+                    "solidity",
+                    "^",
+                    "0.8",
+                    ".20"
+                ],
+                "nodeType": "PragmaDirective",
+                "src": "33:24:20"
+            },
+            {
+                "abstract": false,
+                "baseContracts": [],
+                "canonicalName": "HelloWorld",
+                "contractDependencies": [],
+                "contractKind": "contract",
+                "fullyImplemented": true,
+                "id": 39712,
+                "linearizedBaseContracts": [
+                    39712
+                ],
+                "name": "HelloWorld",
+                "nameLocation": "254:10:20",
+                "nodeType": "ContractDefinition",
+                "nodes": [
+                    {
+                        "constant": false,
+                        "functionSelector": "ef690cc0",
+                        "id": 39683,
+                        "mutability": "mutable",
+                        "name": "greeting",
+                        "nameLocation": "371:8:20",
+                        "nodeType": "VariableDeclaration",
+                        "scope": 39712,
+                        "src": "357:22:20",
+                        "stateVariable": true,
+                        "storageLocation": "default",
+                        "typeDescriptions": {
+                            "typeIdentifier": "t_string_storage",
+                            "typeString": "string"
+                        },
+                        "typeName": {
+                            "id": 39682,
+                            "name": "string",
+                            "nodeType": "ElementaryTypeName",
+                            "src": "357:6:20",
+                            "typeDescriptions": {
+                                "typeIdentifier": "t_string_storage_ptr",
+                                "typeString": "string"
+                            }
+                        },
+                        "visibility": "public"
+                    },
+                    {
+                        "body": {
+                            "id": 39692,
+                            "nodeType": "Block",
+                            "src": "507:44:20",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "id": 39690,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "lValueRequested": false,
+                                        "leftHandSide": {
+                                            "id": 39688,
+                                            "name": "greeting",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39683,
+                                            "src": "517:8:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_string_storage",
+                                                "typeString": "string storage ref"
+                                            }
+                                        },
+                                        "nodeType": "Assignment",
+                                        "operator": "=",
+                                        "rightHandSide": {
+                                            "id": 39689,
+                                            "name": "_initialGreeting",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39685,
+                                            "src": "528:16:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_string_memory_ptr",
+                                                "typeString": "string memory"
+                                            }
+                                        },
+                                        "src": "517:27:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_string_storage",
+                                            "typeString": "string storage ref"
+                                        }
+                                    },
+                                    "id": 39691,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "517:27:20"
+                                }
+                            ]
+                        },
+                        "id": 39693,
+                        "implemented": true,
+                        "kind": "constructor",
+                        "modifiers": [],
+                        "name": "",
+                        "nameLocation": "-1:-1:-1",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39686,
+                            "nodeType": "ParameterList",
+                            "parameters": [
+                                {
+                                    "constant": false,
+                                    "id": 39685,
+                                    "mutability": "mutable",
+                                    "name": "_initialGreeting",
+                                    "nameLocation": "489:16:20",
+                                    "nodeType": "VariableDeclaration",
+                                    "scope": 39693,
+                                    "src": "475:30:20",
+                                    "stateVariable": false,
+                                    "storageLocation": "memory",
+                                    "typeDescriptions": {
+                                        "typeIdentifier": "t_string_memory_ptr",
+                                        "typeString": "string"
+                                    },
+                                    "typeName": {
+                                        "id": 39684,
+                                        "name": "string",
+                                        "nodeType": "ElementaryTypeName",
+                                        "src": "475:6:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_string_storage_ptr",
+                                            "typeString": "string"
+                                        }
+                                    },
+                                    "visibility": "internal"
+                                }
+                            ],
+                            "src": "474:32:20"
+                        },
+                        "returnParameters": {
+                            "id": 39687,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "507:0:20"
+                        },
+                        "scope": 39712,
+                        "src": "463:88:20",
+                        "stateMutability": "nonpayable",
+                        "virtual": false,
+                        "visibility": "public"
+                    },
+                    {
+                        "body": {
+                            "id": 39702,
+                            "nodeType": "Block",
+                            "src": "675:40:20",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "id": 39700,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "lValueRequested": false,
+                                        "leftHandSide": {
+                                            "id": 39698,
+                                            "name": "greeting",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39683,
+                                            "src": "685:8:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_string_storage",
+                                                "typeString": "string storage ref"
+                                            }
+                                        },
+                                        "nodeType": "Assignment",
+                                        "operator": "=",
+                                        "rightHandSide": {
+                                            "id": 39699,
+                                            "name": "_newGreeting",
+                                            "nodeType": "Identifier",
+                                            "overloadedDeclarations": [],
+                                            "referencedDeclaration": 39695,
+                                            "src": "696:12:20",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_string_memory_ptr",
+                                                "typeString": "string memory"
+                                            }
+                                        },
+                                        "src": "685:23:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_string_storage",
+                                            "typeString": "string storage ref"
+                                        }
+                                    },
+                                    "id": 39701,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "685:23:20"
+                                }
+                            ]
+                        },
+                        "functionSelector": "a4136862",
+                        "id": 39703,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [],
+                        "name": "setGreeting",
+                        "nameLocation": "628:11:20",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39696,
+                            "nodeType": "ParameterList",
+                            "parameters": [
+                                {
+                                    "constant": false,
+                                    "id": 39695,
+                                    "mutability": "mutable",
+                                    "name": "_newGreeting",
+                                    "nameLocation": "654:12:20",
+                                    "nodeType": "VariableDeclaration",
+                                    "scope": 39703,
+                                    "src": "640:26:20",
+                                    "stateVariable": false,
+                                    "storageLocation": "memory",
+                                    "typeDescriptions": {
+                                        "typeIdentifier": "t_string_memory_ptr",
+                                        "typeString": "string"
+                                    },
+                                    "typeName": {
+                                        "id": 39694,
+                                        "name": "string",
+                                        "nodeType": "ElementaryTypeName",
+                                        "src": "640:6:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_string_storage_ptr",
+                                            "typeString": "string"
+                                        }
+                                    },
+                                    "visibility": "internal"
+                                }
+                            ],
+                            "src": "639:28:20"
+                        },
+                        "returnParameters": {
+                            "id": 39697,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "675:0:20"
+                        },
+                        "scope": 39712,
+                        "src": "619:96:20",
+                        "stateMutability": "nonpayable",
+                        "virtual": false,
+                        "visibility": "public"
+                    },
+                    {
+                        "body": {
+                            "id": 39710,
+                            "nodeType": "Block",
+                            "src": "888:32:20",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "id": 39708,
+                                        "name": "greeting",
+                                        "nodeType": "Identifier",
+                                        "overloadedDeclarations": [],
+                                        "referencedDeclaration": 39683,
+                                        "src": "905:8:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_string_storage",
+                                            "typeString": "string storage ref"
+                                        }
+                                    },
+                                    "functionReturnParameters": 39707,
+                                    "id": 39709,
+                                    "nodeType": "Return",
+                                    "src": "898:15:20"
+                                }
+                            ]
+                        },
+                        "functionSelector": "fe50cc72",
+                        "id": 39711,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [],
+                        "name": "getGreeting",
+                        "nameLocation": "838:11:20",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 39704,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "849:2:20"
+                        },
+                        "returnParameters": {
+                            "id": 39707,
+                            "nodeType": "ParameterList",
+                            "parameters": [
+                                {
+                                    "constant": false,
+                                    "id": 39706,
+                                    "mutability": "mutable",
+                                    "name": "",
+                                    "nameLocation": "-1:-1:-1",
+                                    "nodeType": "VariableDeclaration",
+                                    "scope": 39711,
+                                    "src": "873:13:20",
+                                    "stateVariable": false,
+                                    "storageLocation": "memory",
+                                    "typeDescriptions": {
+                                        "typeIdentifier": "t_string_memory_ptr",
+                                        "typeString": "string"
+                                    },
+                                    "typeName": {
+                                        "id": 39705,
+                                        "name": "string",
+                                        "nodeType": "ElementaryTypeName",
+                                        "src": "873:6:20",
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_string_storage_ptr",
+                                            "typeString": "string"
+                                        }
+                                    },
+                                    "visibility": "internal"
+                                }
+                            ],
+                            "src": "872:15:20"
+                        },
+                        "scope": 39712,
+                        "src": "829:91:20",
+                        "stateMutability": "view",
+                        "virtual": false,
+                        "visibility": "public"
+                    }
+                ],
+                "scope": 39713,
+                "src": "245:677:20",
+                "usedErrors": [],
+                "usedEvents": []
+            }
+        ],
+        "src": "33:890:20"
+    },
+    "functionHashes": {
+        "getGreeting()": "fe50cc72",
+        "greeting()": "ef690cc0",
+        "setGreeting(string)": "a4136862"
+    },
+    "gasEstimates": {
+        "creation": {
+            "codeDepositCost": "185200",
+            "executionCost": "infinite",
+            "totalCost": "infinite"
+        },
+        "external": {
+            "getGreeting()": "infinite",
+            "greeting()": "infinite",
+            "setGreeting(string)": "infinite"
+        }
+    }
+}
